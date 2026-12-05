@@ -71,7 +71,7 @@
     "format:fix": "bunx --bun pickier . --format --write"
   },
   "devDependencies": {
-    "better-dx": "^0.2.40"
+    "better-dx": "^0.2.44"
   },
   "git-hooks": {
     "pre-commit": {
